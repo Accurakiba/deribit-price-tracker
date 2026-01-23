@@ -47,16 +47,16 @@ Backend-сервис для периодического получения це
 
 ## Структура проекта
 
-app/
-├── api/            # FastAPI роуты
-├── crud/           # CRUD-операции с БД
-├── db/             # Сессия БД и Base
-├── integrations/   # Клиент внешнего сервиса
-├── models/         # ORM-модели
-├── schemas/        # Pydantic-схемы
-├── services/       # Бизнес-логика
-├── worker/         # Celery задачи
-tests/              # Unit-тесты
+app/  
+├── api/            # FastAPI роуты  
+├── crud/           # CRUD-операции с БД  
+├── db/             # Сессия БД и Base  
+├── integrations/   # Клиент внешнего сервиса  
+├── models/         # ORM-модели  
+├── schemas/        # Pydantic-схемы  
+├── services/       # Бизнес-логика  
+├── worker/         # Celery задачи  
+tests/              # Unit-тесты  
 
 ---
 
@@ -83,8 +83,8 @@ docker-compose up --build
 
 ### После запуска:
 
-API будет доступно на `http://localhost:8000`
-Swagger: `http://localhost:8000/docs`
+API будет доступно на `http://localhost:8000`  
+Swagger: `http://localhost:8000/docs`  
 
 ---
 
