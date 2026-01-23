@@ -12,3 +12,5 @@ redis
 
 aiohttp
 requests
+pytest
+httpx
